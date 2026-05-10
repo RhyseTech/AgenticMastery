@@ -702,7 +702,9 @@ function App() {
         <h2 className="footer__title">
           The journey ends where the <em>real work</em> begins.
         </h2>
-        <div className="footer__meta">26 weeks · 9 phases · {totalSections} modules · 3 capstones · Agentic Mastery</div>
+        <div className="footer__meta">
+          26 weeks · 9 phases · {totalSections} modules · 3 capstones · Built with ❤️ by <a href="https://rhysetech.netlify.app/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '4px' }}>Rhyse Tech</a>
+        </div>
       </footer>
     </React.Fragment>
   );
